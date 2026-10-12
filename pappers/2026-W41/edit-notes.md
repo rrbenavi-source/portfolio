@@ -49,8 +49,13 @@ región de México; Joule con contexto conversacional (SAP Learning).
 2. ✅ «Palomita» → «sello de certificado» (decisión de Ricardo, 9-oct).
 3. «Le decimos sábana… en México» se dejó porque es el gancho del título.
 4. ✅ Extensión: se queda en ~2,500 (decisión de Ricardo, 9-oct). No hay más recorte.
-5. Deep Research de Genie queda como «anunció», porque no se confirmó que esté en GA.
-6. SAP readiness: la página de help.sap.com no cargó; abrirla antes de publicar.
+5. ✅ Deep Research de Genie se queda como «anunció» (verificado el 12-oct). Ninguna fuente lo da como GA.
+   El blog del 2-sep-2026 (*Expanding Genie Agents*) dice que el «Agent mode» está «available for all Genie
+   Agents», pero no lo etiqueta como GA ni dice que sea el mismo Deep Research.
+6. ✅ SAP readiness: la página existe y respalda la frase (SAC Help 2026.21; leída el 12-oct con Chrome
+   headless). El administrador de Just Ask corre un *readiness check* del modelo y recibe un reporte con
+   problemas priorizados y recomendaciones. El título real es *Check Your Model's Readiness for Analytical
+   Insights and Just Ask*; ya se corrigió en la cita de ES, EN y el sitio.
 
 ## Figuras planeadas (3) — pendientes de render ES/EN 1080×1350
 

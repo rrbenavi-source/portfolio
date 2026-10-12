@@ -275,7 +275,7 @@ decide what each question the business asks the agent actually means.
 - SAP Knowledge Base Article 3532315 — *Deprecation of Search to Insight feature in SAP Analytics
   Cloud* (deprecated from QRC Q4 2024; successor Just Ask).
   https://userapps.support.sap.com/sap/support/knowledge/en/3532315
-- SAP Help Portal — *Check Your Model's Readiness for Just Ask and Joule Analytical Insights*.
+- SAP Help Portal — *Check Your Model's Readiness for Analytical Insights and Just Ask*.
   https://help.sap.com/docs/SAP_ANALYTICS_CLOUD/18850a0e13944f53aa8a8b7c094ea29e/121c342e23124efb8295f1bb785b2cc0.html
 - SAP Learning — *Managing Conversations with Joule* (Joule keeps the context of the conversation).
   https://learning.sap.com/courses/getting-started-with-joule-for-business-users/managing-conversations-with-joule
