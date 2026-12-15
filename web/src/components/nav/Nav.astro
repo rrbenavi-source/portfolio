@@ -1,5 +1,6 @@
 ---
 import LangToggle from './LangToggle.astro';
+import Mark from '../brand/Mark.astro';
 import { useTranslations, withBase } from '../../i18n/ui';
 import type { Lang } from '../../i18n/ui';
 
@@ -24,7 +25,7 @@ const links = [
 <header class="nav">
   <div class="wrap nav-inner">
     <a href={withBase(home)} class="brand" aria-label="Ricardo Benavides — inicio">
-      RB<span>.</span>
+      <Mark size={30} /><span class="brand-txt">RB<span>.</span></span>
     </a>
     <nav class="nav-links" aria-label={lang === 'en' ? 'Main navigation' : 'Navegación principal'}>
       {links.map(({ label, href }) => (
@@ -68,13 +69,16 @@ const links = [
   }
 
   .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
     font-family: var(--serif);
     font-weight: 400;
     letter-spacing: -0.02em;
     font-size: 1.25rem;
   }
 
-  .brand span {
+  .brand-txt span {
     color: var(--accent);
   }
 

@@ -220,3 +220,11 @@ h1.hero-name .line2 { color: var(--sand); }
 /* Cierre en grafito */
 .contact { background: var(--bg); color: var(--text); position: relative; overflow: hidden; }
 .contact .btn-primary { color: var(--graphite); }
+
+/* Monograma en la portada (guía de marca) */
+.hero-mark { position: absolute; right: clamp(1.25rem, 1rem + 2vw, 2.5rem); top: 0.5rem; color: #fff; }
+@media (max-width: 1000px) { .hero-mark { display: none; } }
+@media (min-width: 1001px) {
+  h1.hero-name { font-size: clamp(2.6rem, 1rem + 5vw, 4.4rem); max-width: calc(100% - 200px); }
+  .hero-sub, .eyebrow { max-width: calc(100% - 200px); }
+}
