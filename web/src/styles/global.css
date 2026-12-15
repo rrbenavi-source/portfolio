@@ -11,26 +11,14 @@ body {
   overflow-x: hidden;
 }
 
-/* Atmospheric layer 1 — radial glows */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background:
-    radial-gradient(70% 50% at 80% -5%, oklch(30% 0.06 168 / 0.35), transparent 70%),
-    radial-gradient(60% 45% at 0% 10%, oklch(28% 0.04 250 / 0.5), transparent 70%);
-  pointer-events: none;
-  z-index: 0;
-}
-
 /* Atmospheric layer 2 — masked grid */
 body::after {
   content: "";
   position: fixed;
   inset: 0;
   background-image:
-    linear-gradient(oklch(100% 0 0 / 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, oklch(100% 0 0 / 0.025) 1px, transparent 1px);
+    linear-gradient(rgb(31 181 168 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(31 181 168 / 0.05) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: radial-gradient(120% 90% at 50% 0%, #000 30%, transparent 80%);
   pointer-events: none;
@@ -58,7 +46,7 @@ section {
 }
 
 .sec-tag {
-  font-family: 'Space Grotesk';
+  font-family: var(--mono);
   font-size: 0.78rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;

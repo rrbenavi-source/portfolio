@@ -180,7 +180,7 @@ const { sections } = Astro.props;
     font-size: 0.84em;
     padding: 0.12em 0.42em;
     border-radius: 6px;
-    background: oklch(20% 0.01 250 / 0.6);
+    background: var(--bg-2);
     border: 1px solid var(--line);
     color: var(--text);
     overflow-wrap: anywhere;
@@ -208,7 +208,7 @@ const { sections } = Astro.props;
     margin: 0 auto;
     border: 1px solid var(--line);
     border-radius: 14px;
-    box-shadow: 0 14px 44px oklch(10% 0.02 250 / 0.45);
+    box-shadow: 0 14px 34px -18px rgb(18 24 33 / 0.35);
   }
 
   .art-fig figcaption {
@@ -216,7 +216,7 @@ const { sections } = Astro.props;
     color: var(--text-faint);
     font-size: 0.8rem;
     margin-top: 0.8rem;
-    font-family: 'Space Grotesk';
+    font-family: var(--sans);
     letter-spacing: 0.02em;
   }
 
@@ -230,12 +230,12 @@ const { sections } = Astro.props;
     overflow-x: auto;
     border: 1px solid var(--line);
     border-radius: 0 0 14px 14px;
-    background: oklch(18% 0.012 250 / 0.75);
+    background: var(--graphite);
     box-shadow: 0 14px 44px oklch(10% 0.02 250 / 0.35);
   }
 
   .art-code-bar {
-    font-family: 'Space Grotesk';
+    font-family: var(--mono);
     font-size: 0.74rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -244,7 +244,7 @@ const { sections } = Astro.props;
     border: 1px solid var(--line);
     border-bottom: none;
     border-radius: 14px 14px 0 0;
-    background: oklch(22% 0.012 250 / 0.85);
+    background: var(--ink);
   }
 
   .art-code :global(code) {
@@ -279,7 +279,7 @@ const { sections } = Astro.props;
     font-size: 0.8rem;
     margin-top: 0.8rem;
     line-height: 1.5;
-    font-family: 'Space Grotesk';
+    font-family: var(--sans);
     letter-spacing: 0.02em;
   }
 
@@ -287,7 +287,7 @@ const { sections } = Astro.props;
     margin: 2.6rem 0;
     padding: 0.4rem 0 0.4rem 1.6rem;
     border-left: 3px solid var(--accent);
-    font-family: 'Space Grotesk';
+    font-family: var(--serif);
     font-size: clamp(1.15rem, 2.2vw, 1.5rem);
     line-height: 1.4;
     letter-spacing: -0.01em;
@@ -335,12 +335,12 @@ const { sections } = Astro.props;
     padding: 1.1rem;
     border: 1px solid var(--line);
     border-radius: 14px;
-    background: oklch(20% 0.01 250 / 0.4);
+    background: var(--surface);
   }
 
   .art-step-n {
-    font-family: 'Space Grotesk';
-    font-weight: 700;
+    font-family: var(--serif);
+    font-weight: 400;
     font-size: 1.1rem;
     color: var(--accent);
     line-height: 1.2;

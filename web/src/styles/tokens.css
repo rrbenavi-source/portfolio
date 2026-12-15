@@ -1,23 +1,52 @@
-/* Design tokens — copied verbatim from github-page/index.html :root block */
+/* Design tokens — guía de marca personal (Marca_Personal_Ricardo_Benavides.html) */
 :root {
-  --bg: oklch(15% 0.012 250);
-  --bg-2: oklch(18% 0.014 250);
-  --surface: oklch(21% 0.016 250);
-  --surface-hi: oklch(25% 0.018 250);
-  --line: oklch(30% 0.015 250);
-  --text: oklch(95% 0.005 250);
-  --text-dim: oklch(72% 0.012 250);
-  --text-faint: oklch(56% 0.012 250);
-  --accent: oklch(82% 0.15 168);
-  --accent-dim: oklch(62% 0.11 168);
-  --gold: oklch(83% 0.12 85);
+  /* Paleta de la guía */
+  --graphite: #121821;
+  --ink: #1C2633;
+  --teal: #1FB5A8;
+  --teal-d: #11857B;
+  --sand: #EDE6DA;
+  --paper: #FAF8F4;
+  --amber: #F2A541;
 
-  --text-hero: clamp(2.6rem, 1rem + 7.5vw, 6.5rem);
-  --text-h2: clamp(1.7rem, 1rem + 2.6vw, 2.9rem);
-  --text-metric: clamp(2.2rem, 1.2rem + 4vw, 4rem);
+  /* Roles (tema claro: papel + tinta) */
+  --bg: var(--paper);
+  --bg-2: #F3EEE6;
+  --surface: #FFFFFF;
+  --surface-hi: #FFFFFF;
+  --line: #E2DDD3;
+  --text: var(--ink);
+  --text-dim: #4A5563;
+  --text-faint: #6A7684;
+  --accent: var(--teal-d);
+  --accent-dim: var(--teal);
+  --gold: #B8730F; /* ámbar oscurecido: el ámbar de la guía no da contraste sobre papel */
+
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-hero: clamp(2.6rem, 1rem + 6.5vw, 5.5rem);
+  --text-h2: clamp(1.7rem, 1rem + 2.6vw, 2.6rem);
+  --text-metric: clamp(2.2rem, 1.2rem + 4vw, 3.6rem);
   --space-section: clamp(4.5rem, 3rem + 7vw, 9rem);
   --maxw: 1180px;
 
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --dur: 600ms;
+}
+
+/* Bloques oscuros de la guía (portada, pie, código): reasignan los roles */
+.hero, footer, .art-code {
+  --bg: var(--graphite);
+  --bg-2: var(--ink);
+  --surface: var(--ink);
+  --surface-hi: #243041;
+  --line: #2A3646;
+  --text: #FFFFFF;
+  --text-dim: #B7C0CB;
+  --text-faint: #8B95A1;
+  --accent: var(--teal);
+  --accent-dim: var(--teal);
+  --gold: var(--amber);
 }
