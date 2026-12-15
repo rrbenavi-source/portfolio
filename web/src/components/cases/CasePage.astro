@@ -1,0 +1,66 @@
+---
+// Página de caso con el estilo del reporte de resultados: portada grafito, franja de cifras y tarjetas.
+import { withBase } from '../../i18n/ui';
+
+interface Stat { v: string; k: string }
+interface Props {
+  c: {
+    eyebrow: string; title: string; lead: string; problem: string; approach: readonly string[];
+    big?: string; bigCaption?: string; stats?: readonly Stat[]; results?: readonly Stat[];
+  };
+  labels: { problem: string; approach: string; results: string };
+  backHref: string;
+  backLabel: string;
+}
+
+const { c, labels, backHref, backLabel } = Astro.props;
+const [t1, ...rest] = c.title.split(': ');
+const t2 = rest.join(': ');
+const lead = c.big ? { v: c.big, k: c.bigCaption ?? '' } : c.results?.[0];
+const others = c.big ? (c.stats ?? []) : (c.results ?? []).slice(1);
+---
+
+<section class="case-hero" aria-labelledby="case-h">
+  <div class="wrap">
+    <span class="eyebrow-mono">{c.eyebrow}</span>
+    <h1 id="case-h">{t1}{t2 && <>:<br /><em>{t2}</em></>}</h1>
+    <p class="case-lede" set:html={c.lead}></p>
+  </div>
+</section>
+
+<section class="case-body">
+  <div class="wrap">
+    <div class="case-band" style={`--n:${others.length}`}>
+      {lead && (
+        <div class="cb cb-lead">
+          <small>{labels.results}</small>
+          <b>{lead.v}</b>
+          <span>{lead.k}</span>
+        </div>
+      )}
+      {others.map((s) => (
+        <div class="cb"><b>{s.v}</b><span>{s.k}</span></div>
+      ))}
+    </div>
+
+    <div class="case-sec">
+      <span class="kicker">01</span>
+      <h2>{labels.problem}</h2>
+      <p class="case-panel">{c.problem}</p>
+    </div>
+
+    <div class="case-sec">
+      <span class="kicker">02</span>
+      <h2>{labels.approach}</h2>
+      <div class="case-steps">
+        {c.approach.map((step, i) => (
+          <div class="case-step"><span class="n">{String(i + 1).padStart(2, '0')}</span><p set:html={step} /></div>
+        ))}
+      </div>
+    </div>
+
+    <p style="margin-top:2.4rem">
+      <a href={withBase(backHref)} class="btn btn-ghost">← {backLabel}</a>
+    </p>
+  </div>
+</section>

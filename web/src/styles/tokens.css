@@ -37,7 +37,7 @@
 }
 
 /* Bloques oscuros de la guía (portada, pie, código): reasignan los roles */
-.hero, footer, .art-code {
+.hero, .case-hero, .cb-lead, footer, .art-code {
   --bg: var(--graphite);
   --bg-2: var(--ink);
   --surface: var(--ink);
