@@ -15,7 +15,7 @@ const { hero } = Astro.props;
     <Mark size={170} class="hero-mark" />
     <span class="eyebrow"><span class="pulse"></span> {hero.eyebrow}</span>
     <h1 class="hero-name" id="hero-name">
-      {hero.name}<br /><span class="line2">{hero.line2}</span>
+      {hero.name}<br /><span class="line2" set:html={hero.line2} />
     </h1>
     <p class="hero-sub" set:html={hero.sub}></p>
     <div class="hero-tags">

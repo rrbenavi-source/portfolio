@@ -228,3 +228,5 @@ h1.hero-name .line2 { color: var(--sand); }
   h1.hero-name { font-size: clamp(2.6rem, 1rem + 5vw, 4.4rem); max-width: calc(100% - 200px); }
   .hero-sub, .eyebrow { max-width: calc(100% - 200px); }
 }
+h1.hero-name .line2 { display: inline-block; margin-top: 0.4rem; font-size: 0.62em; line-height: 1.15; }
+h1.hero-name .line2 em { font-style: normal; color: var(--amber); }

@@ -1,8 +1,8 @@
 export const dict = {
   meta: {
-    homeTitle: 'Ricardo Benavides — Data Architect & Data Engineering SAP Leader',
+    homeTitle: 'Ricardo Benavides — Head of Data & Analytics · SAP × Databricks',
     homeDesc:
-      'Ricardo Benavides — Arquitecto de Datos SAP & Data Engineering SAP Leader. 20+ años en SAP BW/4HANA, SAP Analytics Cloud, BPC, Azure y Databricks.',
+      'Ricardo Benavides — Head of Data & Analytics. Unidades y plataformas de datos que conectan SAP con Databricks, con números que cuadran y retorno medible.',
     trayectoriaTitle: 'Trayectoria — Ricardo Benavides',
     trayectoriaDesc:
       '20 años de impacto medible en arquitectura de datos SAP y analítica: HEINEKEN, CEMEX, Grupo AlEn, Pueblo Bonito y más.',
@@ -36,32 +36,32 @@ export const dict = {
     ctaLinkedin: 'LinkedIn ↗',
   },
   footer: {
-    role: 'Data Architect & Data Engineering SAP Leader',
+    role: 'Head of Data & Analytics · SAP × Databricks',
     location: 'Monterrey, Nuevo León · México',
   },
   hero: {
-    eyebrow: 'Líder de Data Engineering SAP & Arquitecto de Datos · Monterrey, MX',
+    eyebrow: 'Head of Data & Analytics · SAP × Databricks · Monterrey, MX',
     name: 'Ricardo Benavides',
-    line2: 'Data Engineering SAP Leader',
-    sub: 'Data Architect &amp; BI Strategist enfocado en la integración de <strong>SAP &amp; Databricks</strong> y el desarrollo de soluciones value-driven con <strong>más de 20 años</strong> de experiencia. Actualmente dirigiendo equipos y soluciones que se traducen en <strong>ahorros reales y decisiones estratégicas</strong>. SAP BW/4HANA · SAC · BPC · Databricks.',
-    tags: ['Liderazgo de equipos', 'SAP BW/4HANA', 'SAP Analytics Cloud', 'SAP BPC', 'Databricks', 'Estrategia de datos'],
+    line2: 'Datos con arquitectura. <em>Decisiones con retorno.</em>',
+    sub: 'Dirijo equipos y unidades de datos, y diseño la arquitectura que conecta <strong>SAP con el lakehouse</strong> para que las empresas lleven sus datos a la nube y a la IA <strong>sin perder la confianza en el número</strong>, y con un retorno que se puede medir en dinero.',
+    tags: ['SAP × Databricks', 'Gobierno del dato', 'Valor medible'],
     ctaPrimary: { label: 'Conversemos →', href: '/contacto' },
     ctaGhost: { label: 'Ver LinkedIn', href: 'https://www.linkedin.com/in/rrbenavi' },
   },
   metrics: [
     { count: 20, suffix: '+', label: 'Años de experiencia' },
-    { html: '€1.5<span style="font-size:.5em">M</span>', gold: true, label: 'Valor económico generado' },
-    { count: 15, suffix: '', label: 'Profesionales liderados' },
-    { count: 50, suffix: '%', label: 'Ahorro en licenciamiento SAC' },
+    { html: '€1.5<span style="font-size:.5em">M</span>', gold: true, label: 'De beneficio en una solución de datos para manufactura' },
+    { count: 17, suffix: '', label: 'Especialistas dirigidos' },
+    { count: 50, suffix: '%', label: 'Menos costo de licenciamiento de SAP Analytics Cloud' },
   ],
   perfil: {
     tag: '01 — Perfil',
     heading: 'De observar… a anticipar.<br />Datos que se vuelven ventaja competitiva.',
-    lead: 'Líder de Data &amp; Analytics y arquitecto de datos SAP con <strong>visión de negocio</strong>. Dirijo equipos multidisciplinarios y lidero migraciones críticas que convierten los datos en <strong>decisiones medibles y ahorros tangibles</strong>, en sectores como industria, consumo masivo, hotelería y gobierno. Hoy encabezo el equipo de Data Engineering SAP y la arquitectura de datos de HEINEKEN México, impulsando la <strong>integración SAP–Databricks</strong>.',
+    lead: 'Head of Data &amp; Analytics con <strong>visión de negocio</strong>. Dirijo equipos multidisciplinarios y lidero migraciones críticas que convierten los datos en <strong>decisiones medibles y ahorros tangibles</strong>, en sectores como industria, consumo masivo, hotelería y gobierno. Hoy encabezo el equipo de Data Engineering SAP y la arquitectura de datos de HEINEKEN México, impulsando la <strong>integración SAP–Databricks</strong>.',
     cards: [
-      { idx: '+40%', title: 'Más rápido', body: 'Reducción de tiempos de análisis mediante modelos y tableros ejecutivos optimizados.' },
-      { idx: '12+ áreas', title: 'Más preciso', body: 'Mejora de la precisión de indicadores clave para múltiples áreas de negocio.' },
-      { idx: '−50% / −33%', title: 'Más eficiente', body: 'Data Volume Management: menos espacio en base de datos y menos servidores aplicativos.' },
+      { idx: '// Integración', title: 'SAP × Lakehouse', body: 'BW/4HANA, S/4HANA, SAC y Data Intelligence integrados con Databricks. Modernizo sin tirar lo que ya funciona.' },
+      { idx: '// Confianza', title: 'El número cuadra', body: 'Productos de datos conciliados de punta a punta: 1.4 millones de líneas, cero diferencias. Gobierno, linaje y controles desde el diseño.' },
+      { idx: '// Retorno', title: 'Valor medible', body: 'Cada arquitectura se justifica con ahorro: licencias, infraestructura, horas-persona o dinero recuperado.' },
     ],
   },
   expertise: {
