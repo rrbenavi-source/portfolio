@@ -18,6 +18,9 @@ export const dict = {
     dcsolTitle: 'HEINEKEN case — €1.5M in manufacturing · Ricardo Benavides',
     dcsolDesc:
       'A tool that unified the fragmented supply contracts of HEINEKEN Mexico\'s multi-plant operation: €1.5M of economic value.',
+    finanzasTitle: 'HEINEKEN case — Finance data product: ~MXN $360M in savings · Ricardo Benavides',
+    finanzasDesc:
+      'A finance data product on SAP ECC and Databricks that identified ~MXN $360M in savings, with figures that reconcile against the ERP.',
     publicacionesTitle: 'Publications — Ricardo Benavides',
     publicacionesDesc:
       'Collaborative writing on building data products with real impact and the shift from descriptive BI to AI-driven prescriptive analytics.',
@@ -112,6 +115,7 @@ export const dict = {
       { slug: '/en/casos/heineken-genie', tag: 'HEINEKEN Mexico · D&C Solutions', title: 'Genie Sales Assistant: sales in natural language', summary: 'A SAP ECC → Databricks data product and an AI assistant that delivers sales insights without waiting for a report.' },
       { slug: '/en/casos/plataforma-sap', tag: 'HEINEKEN Mexico · D&C Solutions', title: 'SAP analytics platform modernization', summary: 'BW/4HANA 2023 migration, SAC → Analysis for Office with −50% licensing and 300+ reports migrated, leading a ~15-person team.' },
       { slug: '/en/casos/dcsol', tag: 'HEINEKEN Mexico · D&C Solutions', title: '€1.5M of value for a multi-plant operation', summary: 'A tool that unified fragmented supply contracts and moved from reactive management to full control.' },
+      { slug: '/en/casos/finanzas', tag: 'HEINEKEN Mexico · D&C Solutions', title: 'Finance data product: ~MXN $360M in savings', summary: 'The logic of a legacy SAP report, rescued in Databricks and validated against the ERP, so finance could identify and capture savings.' },
     ],
   },
   heineken: {
@@ -166,6 +170,25 @@ export const dict = {
       { v: '€1.4M', k: 'Direct savings' },
       { v: '€100k', k: 'Costs avoided' },
       { v: '€0', k: 'Additional infrastructure investment' },
+    ],
+  },
+  finanzas: {
+    eyebrow: 'Case study · HEINEKEN Mexico · D&C Solutions',
+    title: 'Finance data product: ~MXN $360M in savings identified',
+    lead: 'A financial calculation that lived in a legacy SAP report became a data product on Databricks. With the figure validated against the ERP, finance could identify and capture savings.',
+    problem: 'The calculation depended on a custom SAP ECC report: slow, hard to audit, and built on undocumented business rules. Finance had no reliable, period-by-period figure to act on.',
+    approach: [
+      '<strong>SAP ECC replication to Databricks</strong> of the tables behind the calculation, without touching the ERP.',
+      '<strong>Rescued the logic</strong> of the legacy report: read the code, documented the rules and rewrote them in PySpark.',
+      '<strong>Validated against the source</strong>: the figure reconciles with SAP for 2025 and 2026 before it reaches finance.',
+      'A <strong>data product</strong> finance queries directly, instead of waiting for a report run.',
+    ],
+    big: '~MXN $360M',
+    bigCaption: 'Financial savings identified by the data product. Approximate figures.',
+    stats: [
+      { v: '~MXN $31M', k: 'Savings already captured' },
+      { v: '2025–2026', k: 'Periods reconciled against SAP' },
+      { v: 'SAP ECC → Databricks', k: 'Replication and PySpark logic' },
     ],
   },
   publicaciones: {

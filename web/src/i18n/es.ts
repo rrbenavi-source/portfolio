@@ -18,6 +18,9 @@ export const dict = {
     dcsolTitle: 'Caso HEINEKEN — €1.5M en manufactura · Ricardo Benavides',
     dcsolDesc:
       'Una herramienta que unificó los contratos de suministro fragmentados de la operación multi-planta de HEINEKEN México: €1.5M de valor económico.',
+    finanzasTitle: 'Caso HEINEKEN — Producto de datos financiero: ~$360M MXN de ahorro · Ricardo Benavides',
+    finanzasDesc:
+      'Un producto de datos de finanzas sobre SAP ECC y Databricks que identificó ~$360M MXN de ahorro, con cifras que cuadran contra el ERP.',
     publicacionesTitle: 'Publicaciones — Ricardo Benavides',
     publicacionesDesc:
       'Escritos en colaboración sobre productos de datos con impacto real y la evolución del BI descriptivo hacia la analítica prescriptiva impulsada por IA.',
@@ -112,6 +115,7 @@ export const dict = {
       { slug: '/casos/heineken-genie', tag: 'HEINEKEN México · D&C Solutions', title: 'Genie Sales Assistant: ventas en lenguaje natural', summary: 'Un producto de datos SAP ECC → Databricks y un asistente de IA que entrega insights de ventas sin esperar un reporte.' },
       { slug: '/casos/plataforma-sap', tag: 'HEINEKEN México · D&C Solutions', title: 'Modernización de la plataforma analítica SAP', summary: 'Migración BW/4HANA 2023, SAC → Analysis for Office con −50% en licencias y 300+ reportes migrados, al frente de un equipo de ~15.' },
       { slug: '/casos/dcsol', tag: 'HEINEKEN México · D&C Solutions', title: '€1.5M en valor para una operación multi-planta', summary: 'Una herramienta que unificó contratos de suministro fragmentados y pasó de la gestión reactiva al control total.' },
+      { slug: '/casos/finanzas', tag: 'HEINEKEN México · D&C Solutions', title: 'Producto de datos financiero: ~$360M MXN de ahorro', summary: 'La lógica de un reporte heredado de SAP, rescatada en Databricks y validada contra el ERP, para que finanzas identificara y aplicara ahorro.' },
     ],
   },
   heineken: {
@@ -166,6 +170,25 @@ export const dict = {
       { v: '€1.4M', k: 'Ahorros directos' },
       { v: '€100k', k: 'Costos evitados' },
       { v: '€0', k: 'Inversión adicional en infraestructura' },
+    ],
+  },
+  finanzas: {
+    eyebrow: 'Caso de éxito · HEINEKEN México · D&C Solutions',
+    title: 'Producto de datos financiero: ~$360M MXN de ahorro identificado',
+    lead: 'Un cálculo financiero que vivía en un reporte heredado de SAP pasó a un producto de datos en Databricks. Con la cifra validada contra el ERP, el área de finanzas pudo identificar y aplicar ahorro.',
+    problem: 'El cálculo dependía de un reporte a la medida en SAP ECC: lento, difícil de auditar y con reglas de negocio que no estaban documentadas. Finanzas no tenía una cifra confiable, periodo por periodo, para tomar decisiones.',
+    approach: [
+      '<strong>Réplica de SAP ECC a Databricks</strong> de las tablas que alimentan el cálculo, sin tocar el ERP.',
+      '<strong>Rescate de la lógica</strong> del reporte heredado: se leyó el código, se documentaron las reglas y se reescribieron en PySpark.',
+      '<strong>Validación contra el origen</strong>: la cifra cuadra contra SAP en los periodos 2025 y 2026 antes de llegar a finanzas.',
+      'Un <strong>producto de datos</strong> que finanzas consulta directamente, en lugar de esperar una corrida del reporte.',
+    ],
+    big: '~$360M MXN',
+    bigCaption: 'Ahorro financiero identificado por el producto de datos. Cifras aproximadas.',
+    stats: [
+      { v: '~$31M MXN', k: 'Ahorro ya aplicado' },
+      { v: '2025–2026', k: 'Periodos que cuadran contra SAP' },
+      { v: 'SAP ECC → Databricks', k: 'Réplica y lógica en PySpark' },
     ],
   },
   publicaciones: {
