@@ -44,7 +44,7 @@ export const dict = {
     name: 'Ricardo Benavides',
     line2: 'Data with architecture. <em>Decisions with return.</em>',
     sub: 'I lead data teams and units, and design the architecture that connects <strong>SAP to the lakehouse</strong> so companies can take their data to the cloud and to AI <strong>without losing trust in the number</strong>, with a return you can measure in money.',
-    tags: ['SAP × Databricks', 'Data governance', 'Measurable value'],
+    tags: ['SAP × Databricks', 'SAP Analytics Cloud: 300+ reports, −50% licensing', 'Data governance', 'Measurable value'],
     ctaPrimary: { label: "Let's talk →", href: '/en/contacto' },
     ctaGhost: { label: 'View LinkedIn', href: 'https://www.linkedin.com/in/rrbenavi' },
   },

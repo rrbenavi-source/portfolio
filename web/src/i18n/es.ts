@@ -44,7 +44,7 @@ export const dict = {
     name: 'Ricardo Benavides',
     line2: 'Datos con arquitectura. <em>Decisiones con retorno.</em>',
     sub: 'Dirijo equipos y unidades de datos, y diseño la arquitectura que conecta <strong>SAP con el lakehouse</strong> para que las empresas lleven sus datos a la nube y a la IA <strong>sin perder la confianza en el número</strong>, y con un retorno que se puede medir en dinero.',
-    tags: ['SAP × Databricks', 'Gobierno del dato', 'Valor medible'],
+    tags: ['SAP × Databricks', 'SAP Analytics Cloud: 300+ reportes, −50 % en licencias', 'Gobierno del dato', 'Valor medible'],
     ctaPrimary: { label: 'Conversemos →', href: '/contacto' },
     ctaGhost: { label: 'Ver LinkedIn', href: 'https://www.linkedin.com/in/rrbenavi' },
   },
