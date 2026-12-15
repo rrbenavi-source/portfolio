@@ -11,9 +11,12 @@ const t = useTranslations(lang);
 ---
 
 <BaseLayout lang={lang} title={t.meta.homeTitle} description={t.meta.homeDesc} path="/en/">
-  <Hero hero={t.hero}>
-    <MetricBand slot="metrics" metrics={t.metrics} />
-  </Hero>
+  <Hero hero={t.hero} />
+  <section class="metrics-wrap">
+    <div class="wrap">
+      <MetricBand metrics={t.metrics} />
+    </div>
+  </section>
 
   <section class="sec" id="perfil" aria-labelledby="perfil-h">
     <div class="wrap reveal">

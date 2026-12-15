@@ -9,13 +9,18 @@ const p = t.publicaciones;
 ---
 
 <BaseLayout lang={lang} title={t.meta.publicacionesTitle} description={t.meta.publicacionesDesc} path="/publicaciones">
-  <section class="sec" aria-labelledby="pub-h">
-    <div class="wrap reveal">
+  <section class="page-hero">
+    <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">{p.tag}</span>
         <h2 id="pub-h">{p.heading}</h2>
         <p class="lead">{p.lead}</p>
       </div>
+    </div>
+  </section>
+
+  <section class="sec sec-after-hero" aria-labelledby="pub-h">
+    <div class="wrap reveal">
       <div class="pub-list">
         {
           p.items.map((item) => (

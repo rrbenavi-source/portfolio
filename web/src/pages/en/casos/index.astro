@@ -8,13 +8,18 @@ const t = useTranslations(lang);
 ---
 
 <BaseLayout lang={lang} title={t.meta.casosTitle} description={t.meta.casosDesc} path="/en/casos">
-  <section class="sec" aria-labelledby="casos-h">
-    <div class="wrap reveal">
+  <section class="page-hero">
+    <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">{t.casos.tag}</span>
         <h2 id="casos-h">{t.casos.heading}</h2>
         <p class="lead">{t.casos.lead}</p>
       </div>
+    </div>
+  </section>
+
+  <section class="sec sec-after-hero" aria-labelledby="casos-h">
+    <div class="wrap reveal">
       <div class="grid-3">
         {
           t.casos.cards.map((c) => (

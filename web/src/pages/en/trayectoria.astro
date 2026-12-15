@@ -9,12 +9,17 @@ const { education, certification } = t.trayectoria;
 ---
 
 <BaseLayout lang={lang} title={t.meta.trayectoriaTitle} description={t.meta.trayectoriaDesc} path="/en/trayectoria">
-  <section class="sec" id="experiencia" aria-labelledby="exp-h">
-    <div class="wrap reveal">
+  <section class="page-hero">
+    <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">{t.trayectoria.tag}</span>
         <h2 id="exp-h">{t.trayectoria.heading}</h2>
       </div>
+    </div>
+  </section>
+
+  <section class="sec sec-after-hero" id="experiencia" aria-labelledby="exp-h">
+    <div class="wrap reveal">
       <Timeline items={t.trayectoria.items} />
     </div>
   </section>
